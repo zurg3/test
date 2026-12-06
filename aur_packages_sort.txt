@@ -7,4 +7,5 @@ puddletag
 pulsar-bin
 rig
 ttf-ms-fonts
+warpscout-bin
 xfwm4-themes
